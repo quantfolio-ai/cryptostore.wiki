@@ -19,7 +19,7 @@ Spinning up a NEW service is currently a 3 step process:
     * Launch type: Fargate
     * Revision: latest
     * Cluster: cryptostore
-    * Service Name: Exchange Name (lowercase)
+    * Service Name: <enter the exchange name in lowercase>
     * Number of Tasks: 1
 * Configure network
     * Cluster VPC: vpc-2ff7c455 | Cryptostore
