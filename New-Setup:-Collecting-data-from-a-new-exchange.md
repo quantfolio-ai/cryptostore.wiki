@@ -23,7 +23,7 @@ Spinning up a NEW service is currently a 3 step process:
     * Number of Tasks: 1
 * Configure network
     * Cluster VPC: vpc-2ff7c455 | Cryptostore
-    * Subnets: Choose the first two 
+    * Subnets: Choose the first two (us-east-1a and us-east-1b)
     * Disable service discovery integration
 * Create the Service
 
