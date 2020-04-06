@@ -1,1 +1,45 @@
-docs go here.
+Setting up a new exchange has 3 main components to it:
+* Spinning up a service
+* Generating a config
+* Adding the exchange name to the workflow
+
+### Spinning up a Service
+* On the AWS portal go to the Amazon ECS page
+* Select Clusters and click on the cryptostore cluster
+* Under the services tab, click "Create"
+* Configure service - Use Defaults if not provided here:  
+    * Launch type: Fargate
+    * Task Definition: cryptostore-aws
+    * Launch type: Fargate
+    * Revision: latest
+    * Cluster: cryptostore
+    * Service Name: Exchange Name (lowercase)
+    * Number of Tasks: 1
+* Configure network
+    * Cluster VPC: vpc-2ff7c455 | Cryptostore
+    * Subnets: Choose the first two 
+    * Disable service discovery integration
+* Create the Service
+
+### Generating a config
+* Create a config file in the config folder named exchange_name.yaml
+* An example config for bitmex looks like:
+```
+exchanges:
+    BITMEX:
+        retries: -1
+        l2_book:
+            symbols: [XBTUSD, ETHUSD]
+            book_delta: true
+        trades: [XBTUSD, ETHUSD]
+        ticker: [XBTUSD, ETHUSD]
+        open_interest: [XBTUSD, ETHUSD]
+        funding: [XBTUSD, ETHUSD]
+```
+* Note that not all data types are available for each exchange. For a limited overview of what is available see the cryptofeed demo [here](https://github.com/bmoscon/cryptofeed/blob/master/examples/demo.py)
+* Please test all configs locally first!
+
+### Modify the Workflow
+* Navigate to the aws.yml file found in.github/workflows/ 
+* Add the exchange name to active_exchanges on lines 40 and 50.
+* When this is commited, Github will now spin up the desired config on the AWS service 
