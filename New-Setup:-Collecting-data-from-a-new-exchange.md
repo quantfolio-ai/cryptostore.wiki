@@ -4,8 +4,8 @@ Setting up a new exchange has 3 main components to it:
 * Adding the exchange name to the workflow
 
 ### Spinning up a Service
-* On the AWS portal go to the Amazon ECS page
-* Select Clusters and click on the cryptostore cluster
+* On the AWS portal go to the [Amazon ECS Page](https://console.aws.amazon.com/ecs/home?region=us-east-1#/clusters)
+* Select Clusters and click on the [cryptostore cluster](https://console.aws.amazon.com/ecs/home?region=us-east-1#/clusters/cryptostore/services)
 * Under the services tab, click "Create"
 * Configure service - Use Defaults if not provided here:  
     * Launch type: Fargate
@@ -42,4 +42,4 @@ exchanges:
 ### Modify the Workflow
 * Navigate to the aws.yml file found in.github/workflows/ 
 * Add the exchange name to active_exchanges on lines 40 and 50.
-* When this is commited, Github will now spin up the desired config on the AWS service 
+* When this is committed, Github will now spin up the desired config on the AWS service 
