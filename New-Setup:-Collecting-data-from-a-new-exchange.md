@@ -15,7 +15,7 @@ Spinning up a NEW service is currently a 3 step process:
 * Under the services tab, click "Create"
 * Configure service - Use Defaults if not provided here:  
     * Launch type: Fargate
-    * Task Definition: cryptostore-aws
+    * Task Definition: cryptostore-null
     * Launch type: Fargate
     * Revision: latest
     * Cluster: cryptostore
