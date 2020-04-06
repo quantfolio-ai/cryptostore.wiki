@@ -35,7 +35,7 @@ Spinning up a NEW service is currently a 3 step process:
 * Stop all tasks
 
 ### Generating a config
-* Create a config file in the [config folder](../../tree/production/config) named "exchange_name.yaml"
+* Create a config file in the [config folder](../tree/production/config) named "exchange_name.yaml"
 * An example config for "bitmex.yaml" looks like:
 ```
 exchanges:
