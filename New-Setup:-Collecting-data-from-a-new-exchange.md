@@ -43,3 +43,8 @@ exchanges:
 * Navigate to the aws.yml file found in.github/workflows/ 
 * Add the exchange name to active_exchanges on lines 40 and 50.
 * When this is committed, Github will now spin up the desired config on the AWS service 
+
+### Debugging
+* All actions are carried out by github, so you'll find the logs for the run in the [github actions page](https://github.com/quantfolio-ai/cryptostore/actions)
+* If you need to fix something in the config, simply change and push to the branch.
+* If you need to re-run the actions after correcting something in AWS, you can touch and redeploy, or re-run the actions directly if you have permissions to do so. (Note: You will need to drill down in to the action to expose that option... it's hidden)
