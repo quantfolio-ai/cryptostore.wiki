@@ -50,13 +50,16 @@ exchanges:
         funding: [XBTUSD, ETHUSD]
 ```
 * Note that not all data types are available for each exchange. For a limited overview of what is available see the cryptofeed demo [here](https://github.com/bmoscon/cryptofeed/blob/master/examples/demo.py)
-* Please test all configs locally first!
-* Commit this file and push to the 'production' branch on origin.
+* REQUIRED: Test config changes locally
 
 ### Modify the Workflow
 * Navigate to the aws.yml file found [here](https://github.com/quantfolio-ai/cryptostore/blob/production/.github/workflows/aws.yml) 
 * Add the exchange name to active_exchanges on lines [40](https://github.com/quantfolio-ai/cryptostore/blob/production/.github/workflows/aws.yml#L40) and [50](https://github.com/quantfolio-ai/cryptostore/blob/production/.github/workflows/aws.yml#L50).
 * When this is committed, Github will now spin up the desired config on the AWS service 
+
+### Commit the code and kick off the deployment
+* Commit the files 'config/your_exchange.yaml' and '.github/workflows/aws.yaml'
+* Push to the 'production' branch on github
 
 ### Debugging
 * All actions are carried out by github, so you'll find the logs for the run in the [github actions page](https://github.com/quantfolio-ai/cryptostore/actions)
