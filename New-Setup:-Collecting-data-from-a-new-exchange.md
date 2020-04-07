@@ -54,8 +54,8 @@ exchanges:
 * Commit this file and push to the 'production' branch on origin.
 
 ### Modify the Workflow
-* Navigate to the aws.yml file found [here](https://github.com/quantfolio-ai/cryptostore/actions) 
-* Add the exchange name to active_exchanges on lines 40 and 50.
+* Navigate to the aws.yml file found [here](https://github.com/quantfolio-ai/cryptostore/blob/production/.github/workflows/aws.yml) 
+* Add the exchange name to active_exchanges on lines [40](https://github.com/quantfolio-ai/cryptostore/blob/production/.github/workflows/aws.yml#L40) and [50](https://github.com/quantfolio-ai/cryptostore/blob/production/.github/workflows/aws.yml#L50).
 * When this is committed, Github will now spin up the desired config on the AWS service 
 
 ### Debugging
