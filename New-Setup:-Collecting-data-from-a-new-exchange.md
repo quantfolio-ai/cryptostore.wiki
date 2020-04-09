@@ -6,7 +6,7 @@ Setting up a new exchange has 3 main components to it:
 ### Spinning up a Service
 Spinning up a NEW service is currently a 3 step process:
 * Create a new cluster service in AWS
-* Stop all tasks
+* Create an exchange config file
 * Deploy to production, creating new tasks.
 
 #### Creating the Cluster Service
@@ -26,13 +26,6 @@ Spinning up a NEW service is currently a 3 step process:
     * Subnets: Choose the first two (us-east-1a and us-east-1b)
     * Disable service discovery integration
 * Create the Service
-
-#### Stopping all tasks
-* On the AWS portal go to the [Amazon ECS Page](https://console.aws.amazon.com/ecs/home?region=us-east-1#/clusters)
-* Select Clusters and click on the [cryptostore cluster](https://console.aws.amazon.com/ecs/home?region=us-east-
-* Select the Tasks Tab
-* Select all tasks
-* Stop all tasks
 
 ### Generating a config
 * Create a config file in the [config folder](../tree/production/config) named "exchange_name.yaml"
