@@ -57,12 +57,12 @@ exchanges:
 ### Set up aggregation
 * You will need to set up a crawler in AWS Glue to generate the schema for the data so it can be aggregated:
 1. Go to the [AWS Glue Crawler Creation Page](https://console.aws.amazon.com/glue/home?region=us-east-1#addCrawler:)
-1. For Name, enter "QF_Historical_<EXCHANGE>_Crawler", replacing <EXCHANGE> with your exchange.
+1. For Name, enter "QF_Historical_&lt;EXCHANGE&gt;_Crawler", replacing &lt;EXCHANGE&gt; with your exchange.
 1. Crawler source type is "Data stores", which is likely already selected for you.
 1. For each feed you are getting from the exchange, you will do the following:
     1. Data store is 'S3'
     1. Crawl data in a 'Specified path in my account'
-    1. For the path, there should be a folder icon to the right. Click it to select. The path should be of the form "s3://quantfolio-ai-data-collection/<EXCHANGE>/<FEED>".
+    1. For the path, there should be a folder icon to the right. Click it to select. The path should be of the form "s3://quantfolio-ai-data-collection/&lt;EXCHANGE&gt;/&lt;FEED&gt;".
     1. Click 'Next'
     1. If you have more feeds to add, select "yes" on "add another data store". Otherwise leave the default of "no".
     1. Click 'Next'
@@ -70,7 +70,7 @@ exchanges:
 1. Choose an existing IAM role, "AWSGlueServiceRole-quantfolio-glue-historical-crawler"
 1. Frequency should be the default, "Run on demand"
 1. Database is "quantfolio-cryptostore-historical-data"
-1. Prefix, use you exchange followed by an underscore, "<EXCHANGE>_"
+1. Prefix, use you exchange followed by an underscore, "&lt;EXCHANGE&gt;_"
 1. Click the down arrow to open Grouping behavior for S3 data (optional), and check the box "Create a single schema for each S3 path"
 1. Click Next
 1. Click Finish
