@@ -68,10 +68,12 @@ exchanges:
     1. Click 'Next'
 1. Select "Choose an existing IAM-Role"
 1. Choose an existing IAM role, "AWSGlueServiceRole-quantfolio-glue-historical-crawler"
+1. Click Next
 1. Frequency should be the default, "Run on demand"
+1. Click Next
 1. Database is "quantfolio-cryptostore-historical-data"
-1. Prefix, use you exchange followed by an underscore, "&lt;EXCHANGE&gt;_"
-1. Click the down arrow to open Grouping behavior for S3 data (optional), and check the box "Create a single schema for each S3 path"
+1. Prefix, use you exchange followed by three underscores (IMPORTANT), "&lt;EXCHANGE&gt;___"
+1. Open Grouping behavior for S3 data, and check the box "Create a single schema for each S3 path"
 1. Click Next
 1. Click Finish
 1. Find your crawler in the list and click on it.
