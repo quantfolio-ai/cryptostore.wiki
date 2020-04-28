@@ -55,6 +55,7 @@ exchanges:
 * Push to the 'production' branch on github
 
 ### Set up aggregation
+* Any time EXCHANGE is referenced below, it refers to the name of the exchange, in all caps.
 * You will need to set up a crawler in AWS Glue to generate the schema for the data so it can be aggregated:
 1. Go to the [AWS Glue Crawler Creation Page](https://console.aws.amazon.com/glue/home?region=us-east-1#addCrawler:)
 1. For Name, enter "QF_Historical_EXCHANGE_Crawler", replacing EXCHANGE with your exchange.
