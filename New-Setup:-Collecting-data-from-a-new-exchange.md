@@ -71,7 +71,7 @@ exchanges:
 1. Click Next
 1. Frequency should be the default, "Run on demand"
 1. Click Next
-1. Database is "quantfolio-cryptostore-historical-data"
+1. Database is "quantfolio_cryptostore_historical_data"
 1. (IMPORTANT) Prefix, use the exchange followed by THREE underscores, "EXCHANGE___"
 1. Open Grouping behavior for S3 data, and check the box "Create a single schema for each S3 path"
 1. Click Next
